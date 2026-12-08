@@ -1,0 +1,39 @@
+body {
+    text-align: center;
+}
+div {
+    height:100px;
+    width:200px;
+    display: inline-block;
+    border: 2px solid black;
+}
+#container {
+    width: 1200px;
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    /* flex-wrap: wrap; */
+    align-items: center;
+    /* align-content: flex-start; */
+}
+#box1 {
+    background-color: red;
+}
+#box2 {
+    background-color: blue;
+    height: 200px;
+    /* align-self: flex-end; */
+    flex-shrink: 2;
+}
+#box3 {
+    background-color: green;
+    height: 75px;
+    flex-grow: 2;
+}
+#box4 {
+    background-color: yellow;
+}
+#box5 {
+    background-color: purple;
+}

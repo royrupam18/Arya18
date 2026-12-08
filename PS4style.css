@@ -1,0 +1,30 @@
+#navbar {
+    background-color: black;
+}
+button {
+    background-color: orange;
+    display:inline;
+}
+#logo {
+    color: orange;
+    font-size: 25px;
+}
+a {
+    margin-right: 170px;
+    color: white;
+    text-decoration: none;
+}
+.contentbox {
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+}
+#content {
+    height: 700px;
+}
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

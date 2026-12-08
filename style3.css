@@ -1,0 +1,11 @@
+div {
+    height: 90px;
+    width: 90px;
+    background-color: red;
+    border: 2px solid black;
+    display: inline-block;
+}
+#box1 {
+    background-image: url(images.jpg);
+    background-size: cover;
+}
